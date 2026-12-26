@@ -22,7 +22,7 @@ cd /test_run/clickhouse-airflow-kafka-final
 chmod -R 777 airflow/logs
 ```
 
-Не забудьте скопировать подготовленный на 1 шаге датасет в папку стенда `/test_run/clickhouse-airflow-kafka-final/`.
+Не забудьте скопировать подготовленный на 1 шаге датасет `oanda_dataset.csv` в папку стенда `/test_run/clickhouse-airflow-kafka-final/`.
 
 В yaml-файлах в секциях ports используется ip "192.168.56.101", ip-адрес вашей VM может отличаться. При необходимости укажите ip-адрес вашей VM.
 
