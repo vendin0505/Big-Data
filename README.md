@@ -5,13 +5,13 @@ https://huggingface.co/datasets/keeprich/oanda-trading-data
 
 ## Структура репозитория
 * `clickhouse-airflow-kafka-final/` - конфигурация Docker Compose, Airflow, DAG-и (`oanda_kafka_watcher_dag.py`, `oanda_incremental_etl_dag.py`), коллбэки (`oanda_kafka_callbacks.py`), генератор (`stream_generator.py`).
-* `sql/` - DDL-скрипты инициализации слоёв `staging`, `storage` и `data_marts` в ClickHouse.
+* `sql/` - скрипты инициализации слоёв `staging`, `storage` и `data_marts` в ClickHouse.
 * `dataset/` - скрипт подготовки датасета (`merge_dataset.py`).
 * `docs/` - отчёт по работе.
 
 ## Инструкция по развёртыванию
 ### 1. Подготовка датасета
-С помощью файла `dataset/merge_dataset.py` соберите 6 файлов датасета в один csv-файл.
+С помощью файла `dataset/merge_dataset.py` соберите 6 файлов датасета (https://huggingface.co/datasets/keeprich/oanda-trading-data) в один csv-файл.
 
 ### 2. Подготовка директорий
 ```bash
