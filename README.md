@@ -1,5 +1,8 @@
 # Построение сквозного событийно-управляемого конвейера данных (Event-Driven End-to-End Data Pipeline) на базе Apache Kafka, ClickHouse и Apache Airflow
 
+## Датасет, используемый в работе
+https://huggingface.co/datasets/keeprich/oanda-trading-data
+
 ## Структура репозитория
 * `clickhouse-airflow-kafka-final/` - конфигурация Docker Compose, Airflow, DAG-и (`oanda_kafka_watcher_dag.py`, `oanda_incremental_etl_dag.py`), коллбэки (`oanda_kafka_callbacks.py`), генератор (`stream_generator.py`).
 * `sql/` - DDL-скрипты инициализации слоёв `staging`, `storage` и `data_marts` в ClickHouse.
