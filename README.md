@@ -11,7 +11,7 @@ https://huggingface.co/datasets/keeprich/oanda-trading-data
 
 ## Инструкция по развёртыванию
 ### 1. Подготовка датасета
-В папке `dataset/` уже лежат исходные 6 файлов датасета и собранный 1 файл датасета `oanda_dataset.csv` (именно `oanda_dataset.csv` используется в работе).
+В папке `dataset/` уже лежат исходные 6 файлов датасета и 1 объединённый файл `oanda_dataset.csv` (именно `oanda_dataset.csv` используется в работе).
 
 *Примечание: С помощью файла `dataset/merge_dataset.py` можно самостоятельно объединить 6 csv-файлов в 1 файл `oanda_dataset.csv`.* 
 
